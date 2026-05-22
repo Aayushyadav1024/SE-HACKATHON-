@@ -1,0 +1,132 @@
+{
+  "common": {
+    "next": "Next",
+    "back": "Back",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "loading": "Loading...",
+    "save": "Save",
+    "edit": "Edit",
+    "cancel": "Cancel",
+    "success": "Success",
+    "error": "Error"
+  },
+  "landing": {
+    "tagline": "AI-Enabled Rural Telehealth Platform",
+    "select_language": "Choose Language / language selector",
+    "login": "Log In",
+    "signup": "Sign Up"
+  },
+  "auth": {
+    "email": "Email Address",
+    "password": "Password",
+    "confirm_password": "Confirm Password",
+    "role_patient": "I am a Patient",
+    "role_doctor": "I am a Doctor",
+    "create_account": "Create Account",
+    "login_button": "Log In",
+    "no_account": "Don't have an account? Sign Up",
+    "have_account": "Already have an account? Log In"
+  },
+  "onboarding": {
+    "patient_title": "Patient Onboarding",
+    "doctor_title": "Doctor Onboarding",
+    "step_1": "Step 1: General Info",
+    "step_2": "Step 2: Medical History",
+    "step_3": "Step 3: Review",
+    "full_name": "Full Name",
+    "age": "Age",
+    "gender": "Gender",
+    "district": "District",
+    "state": "State",
+    "lang_pref": "Preferred Language",
+    "blood_group": "Blood Group",
+    "known_conditions": "Known Conditions",
+    "allergies": "Allergies",
+    "current_medications": "Current Medications",
+    "phone": "Phone Number",
+    "languages_spoken": "Languages Spoken",
+    "reg_number": "Registration Number",
+    "specialization": "Specialization",
+    "experience": "Years of Experience",
+    "bio": "Biography",
+    "availability": "Weekly Availability",
+    "pending_approval": "Pending Approval",
+    "pending_msg": "Your doctor profile is under review by our admin panel. We will notify you once you are approved.",
+    "select_slots": "Select Active Slots"
+  },
+  "patient_dashboard": {
+    "greeting": "Hi {{name}}",
+    "upcoming": "Upcoming Appointment",
+    "quick_actions": "Quick Actions",
+    "chat_ai": "Chat with AI",
+    "book_appt": "Book Appointment",
+    "recent_consults": "Recent Consultations",
+    "join_meet": "Join Meet"
+  },
+  "ai_chat": {
+    "title": "MedAssist AI",
+    "placeholder": "Describe your symptoms...",
+    "end_chat": "End Chat",
+    "booking_suggest": "Based on our analysis, we recommend booking a consult with a specialist.",
+    "book_now": "Book Appointment Now"
+  },
+  "booking": {
+    "title": "Book Appointment",
+    "choose_specialty": "Select Specialization",
+    "choose_doctor": "Choose Doctor",
+    "choose_slot": "Choose Slot & Confirm",
+    "experience": "{{years}} years experience",
+    "languages": "Languages: {{langs}}",
+    "booking_success": "Appointment Booked Successfully!",
+    "success_details": "Your appointment is confirmed. You can view details in your dashboard."
+  },
+  "consultations": {
+    "title": "Consultation History",
+    "summary": "Consultation Summary",
+    "prescription": "Prescription",
+    "no_consultations": "No past consultations found."
+  },
+  "doctor_dashboard": {
+    "title": "Doctor Dashboard",
+    "today": "Today's Appointments",
+    "upcoming": "Upcoming Appointments",
+    "patient_info": "Patient Info",
+    "tabs": {
+      "dashboard": "Dashboard",
+      "history": "Consultations",
+      "profile": "Profile"
+    }
+  },
+  "pre_call": {
+    "title": "Pre-Call Patient View",
+    "profile": "Patient Profile",
+    "conditions": "Known Conditions",
+    "allergies": "Allergies",
+    "medications": "Current Medications",
+    "ai_summary": "AI Consult Summary",
+    "past_consultations": "Past Consultations",
+    "last_prescription": "Last Prescription",
+    "join_meet": "Join Consultation Meeting"
+  },
+  "post_call": {
+    "title": "Post-Call Entry",
+    "summary": "Consultation Summary Notes",
+    "prescription": "Prescription details & dosage instructions",
+    "submit": "Submit Consultation Record"
+  },
+  "admin_dashboard": {
+    "title": "Admin Dashboard",
+    "overview": "Platform Overview",
+    "doctor_approvals": "Pending Doctor Approvals",
+    "all_users": "Platform Users",
+    "appointments": "Total Appointments",
+    "total_patients": "Total Patients",
+    "total_doctors": "Total Doctors",
+    "approve": "Approve",
+    "reject": "Reject",
+    "doctor_name": "Doctor Name",
+    "status": "Status",
+    "role": "Role"
+  }
+}
